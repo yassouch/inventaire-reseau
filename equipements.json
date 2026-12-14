@@ -1,0 +1,6 @@
+[
+  {"nom": "R1", "type": "routeur", "ip": "192.168.1.1"},
+  {"nom": "SW1", "type": "switch", "ip": "192.168.1.2"},
+  {"nom": "FW1", "type": "pare-feu", "ip": "10.0.0.254"},
+  {"nom": "SRV-WEB", "type": "serveur", "ip": "172.16.0.300"}
+]
